@@ -1,0 +1,9 @@
+﻿模块,选型,关键参数,参考单价(元),参数来源平台,来源URL,采集时间,参考单价_数值(元)
+主控,ESP32-S3 SoC/WROOM-1,ESP32-S3 是功能强大的 AI SoC，集成 Wi-Fi 4 和 Bluetooth 5 (LE)，拥有丰富的外设，专为 AIoT 应用设计。,约16元(待立创核验),乐鑫官网(Espressif),https://www.espressif.com/zh-hans/products/socs/esp32-s3,2026-11-25 14:51:47,16.0
+语音,WM8960 Audio / 麦克风参考方案,WM8960 立体声编解码模块 I2S/I2C接口 低功耗,"约2元(驻极体MIC+降噪, 待核验)",微雪电子(Waveshare),https://www.waveshare.net/shop/WM8960-Audio-Board.htm,2026-11-25 14:51:49,2.0
+图像,OV5640 / OV2640 摄像头模块参考,OV5640摄像头模块A型 500万像素,"约8元(OV2640模组, 待立创核验)",微雪电子(Waveshare),https://www.waveshare.net/shop/OV5640-Camera-Board-A.htm,2026-11-25 14:51:52,8.0
+姿态,10-DOF IMU (MPU9250/MPU6050参考),10轴传感器 MPU9250 3轴加速度/陀螺仪/磁力计,"约5元(MPU6050裸片/模组, 待核验)",微雪电子(Waveshare),https://www.waveshare.net/shop/10-DOF-IMU-Sensor-C.htm,2026-11-25 14:51:55,5.0
+显示,0.96inch-LCD-Module (SPI彩色屏),0.96寸彩色LCD扩展板 IPS屏 160×80高清分辨率 SPI接口,"约8元(裸屏模组, 待立创核验)",微雪电子(Waveshare),https://www.waveshare.net/shop/0.96inch-LCD-Module.htm,2026-11-25 14:52:07,8.0
+温湿度,SHT30,"精度±0.3℃/±2%RH, I2C接口 (立创商城首页可访问(HTTP 200))",约6元(待立创核价),立创商城/供应链调研,https://www.szlcsc.com/,2026-11-25 14:52:08,6.0
+电源,3.7V 400mAh锂电 + TP4056,"Type-C充电, 过充/过压/过流保护",约6元(待核价),立创商城/供应链调研,https://www.szlcsc.com/,2026-11-25 14:52:08,6.0
+结构,ABS卡扣外壳 + 硅胶件,阻燃、防滑、生活防水结构件,约4元(开模/3D打印摊销),立创商城/供应链调研,https://www.szlcsc.com/,2026-11-25 14:52:08,4.0

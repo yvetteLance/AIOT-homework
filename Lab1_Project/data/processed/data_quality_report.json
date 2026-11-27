@@ -1,0 +1,16 @@
+{
+  "raw_rows": 66,
+  "noise_filtered": 5,
+  "clean_rows": 49,
+  "dedup_removed": 12,
+  "chips_covered": [
+    "ESP32",
+    "ESP32-S3",
+    "RP2040",
+    "STM32",
+    "nRF52840"
+  ],
+  "generated_at": "2026-11-27 16:57:48",
+  "bom_rows": 8,
+  "report_rows": 14
+}

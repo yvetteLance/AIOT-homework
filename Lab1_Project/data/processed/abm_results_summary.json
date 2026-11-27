@@ -1,0 +1,98 @@
+{
+  "generated_at": "2026-11-27 17:03:05",
+  "n_consumers": 500,
+  "n_rounds": 1000,
+  "seed": 42,
+  "anchor_mid_price": 68.45,
+  "weights": {
+    "成本": 0.2,
+    "便携性": 0.25,
+    "功耗续航": 0.25,
+    "功能实用性": 0.2,
+    "量产可行性": 0.1
+  },
+  "plans": {
+    "方案一·入门极简": {
+      "short_name": "方案一(入门极简)",
+      "mcu": "ESP32 基础版",
+      "bom_cost": 28.0,
+      "target_price": 49.0,
+      "dimensions_mm": "64×44×16mm(偏大)",
+      "weight_g": 54.0,
+      "battery_hours": 6.0,
+      "mean_score": 68.59,
+      "std_score": 0.654,
+      "ci_95": [
+        67.1,
+        69.6
+      ],
+      "base_metrics": {
+        "成本": 0.92,
+        "便携性": 0.62,
+        "功耗续航": 0.6,
+        "功能实用性": 0.55,
+        "量产可行性": 0.9
+      },
+      "conclusion": "成本极低但无屏无视觉、算力较弱，仅适合入门教学"
+    },
+    "方案二·均衡全能（优选）": {
+      "short_name": "方案二(均衡优选)",
+      "mcu": "ESP32-S3-WROOM-1",
+      "bom_cost": 55.0,
+      "target_price": 99.0,
+      "dimensions_mm": "55×38×12mm",
+      "weight_g": 42.0,
+      "battery_hours": 10.0,
+      "mean_score": 90.33,
+      "std_score": 0.359,
+      "ci_95": [
+        89.51,
+        90.86
+      ],
+      "base_metrics": {
+        "成本": 0.88,
+        "便携性": 0.92,
+        "功耗续航": 0.91,
+        "功能实用性": 0.91,
+        "量产可行性": 0.92
+      },
+      "conclusion": "综合得分最高，成本/便携/续航/多模态均衡，市场适配性最优"
+    },
+    "方案三·高端全功能": {
+      "short_name": "方案三(高端全功能)",
+      "mcu": "ESP32-S3 高端模组(16M+8M)",
+      "bom_cost": 95.0,
+      "target_price": 189.0,
+      "dimensions_mm": "68×48×18mm",
+      "weight_g": 68.0,
+      "battery_hours": 7.0,
+      "mean_score": 69.84,
+      "std_score": 0.894,
+      "ci_95": [
+        68.02,
+        71.21
+      ],
+      "base_metrics": {
+        "成本": 0.54,
+        "便携性": 0.68,
+        "功耗续航": 0.72,
+        "功能实用性": 0.96,
+        "量产可行性": 0.72
+      },
+      "conclusion": "功能最全但BOM成本高、体积重量增加且续航下降，仅适小众专业市场"
+    }
+  },
+  "sensitivity_screen_upgrade": {
+    "baseline_096_mean": 90.35,
+    "variant_154_mean": 84.33,
+    "delta_score": -6.02,
+    "delta_bom_rmb": 7.0,
+    "delta_weight_g": 6.0,
+    "delta_battery_hours": -1.5
+  },
+  "figures": {
+    "fig2": "D:\\tencent file\\AIOT智能体系统设计\\Lab1_Project\\outputs\\fig2_abm_score_distribution.png",
+    "fig3": "D:\\tencent file\\AIOT智能体系统设计\\Lab1_Project\\outputs\\fig3_plan_radar.png",
+    "fig4_sensitivity": "D:\\tencent file\\AIOT智能体系统设计\\Lab1_Project\\outputs\\fig4_sensitivity_screen_size.png"
+  }
+}

@@ -1,0 +1,14 @@
+﻿数据源类别,平台,入口URL,robots允许,试抓状态,检测时间
+电商平台,淘宝,https://s.taobao.com/search?q=ESP32,False,disallowed by robots.txt,2026-11-25 14:49:55
+电商平台,京东,https://search.jd.com/Search?keyword=ESP32,True,OK (HTTP 200),2026-11-25 14:50:02
+电商平台,拼多多,https://mobile.yangkeduo.com/,False,disallowed by robots.txt,2026-11-25 14:50:03
+电商平台(开源硬件),微雪电子(Waveshare),https://www.waveshare.net/left_column/ESP32-Board-Kit.htm,True,OK (HTTP 200),2026-11-25 14:50:08
+电商平台(开源硬件),Seeed Studio,https://www.seeedstudio.com/catalogsearch/result/?q=XIAO+ESP32S3,True,OK (HTTP 200),2026-11-25 14:50:11
+技术社区,GitHub API,https://api.github.com/search/repositories?q=xiaozhi-esp32&per_page=3,True,OK (HTTP 200),2026-11-25 14:50:14
+技术社区,CSDN,https://so.csdn.net/so/search?q=ESP32-S3,False,disallowed by robots.txt,2026-11-25 14:50:16
+技术社区,电子发烧友,https://www.elecfans.com/,True,BLOCKED (HTTP 403),2026-11-25 14:50:19
+技术社区,21IC,https://www.21ic.com/,True,OK (HTTP 200),2026-11-25 14:50:24
+行业资讯,与非网(Eefocus),https://www.eefocus.com/,True,OK (HTTP 200),2026-11-25 14:50:32
+元器件平台,乐鑫官网(Espressif),https://www.espressif.com/zh-hans/products/socs/esp32-s3,True,OK (HTTP 200),2026-11-25 14:50:43
+元器件平台,立创商城,https://www.szlcsc.com/,True,OK (HTTP 200),2026-11-25 14:50:48
+元器件平台,DigiKey,https://www.digikey.cn/,True,BLOCKED (HTTP 403),2026-11-25 14:50:50
