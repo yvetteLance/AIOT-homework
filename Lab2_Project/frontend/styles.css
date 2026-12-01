@@ -1,0 +1,80 @@
+/* 补充样式与无 CDN 时的基础兜底样式 */
+* {
+  box-sizing: border-box;
+}
+
+#message-list {
+  display: flex;
+  flex-direction: column;
+  scroll-behavior: smooth;
+}
+
+.message {
+  max-width: 82%;
+  padding: 0.75rem 1rem;
+  border-radius: 1rem;
+  line-height: 1.6;
+  font-size: 0.9375rem;
+  white-space: pre-wrap;
+  word-break: break-word;
+  animation: fadeIn 0.16s ease-out;
+}
+
+.message.user {
+  align-self: flex-end;
+  background-color: #4f46e5;
+  color: #ffffff;
+  border-bottom-right-radius: 0.25rem;
+}
+
+.message.assistant {
+  align-self: flex-start;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  border: 1px solid #e2e8f0;
+  border-bottom-left-radius: 0.25rem;
+}
+
+html.dark .message.assistant {
+  background-color: #1e293b;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+
+.message.error {
+  align-self: center;
+  max-width: 92%;
+  background-color: #fff1f2;
+  color: #be123c;
+  border: 1px solid #fecdd3;
+  font-size: 0.875rem;
+}
+
+html.dark .message.error {
+  background-color: rgba(136, 19, 55, 0.35);
+  color: #fda4af;
+  border-color: #881337;
+}
+
+.typing-cursor::after {
+  content: '▍';
+  display: inline-block;
+  margin-left: 2px;
+  animation: blink 0.9s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

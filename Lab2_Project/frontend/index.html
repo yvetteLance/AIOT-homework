@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qwen3.5-0.8B 本地 LLM Chat 系统</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    if (window.tailwind) {
+      tailwind.config = {
+        darkMode: 'class'
+      };
+    }
+  </script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 min-h-screen transition-colors duration-200">
+  <div class="max-w-5xl mx-auto h-screen flex flex-col p-3 sm:p-5 gap-3">
+    <!-- 顶部栏 -->
+    <header class="flex flex-wrap items-center justify-between gap-3 px-4 py-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-indigo-600 text-white flex items-center justify-center font-bold text-sm shadow">
+          AI
+        </div>
+        <div>
+          <h1 class="text-base sm:text-lg font-semibold leading-tight">本地 LLM Chat 网页系统</h1>
+          <p class="text-xs text-slate-500 dark:text-slate-400">
+            llama.cpp + Qwen3.5-0.8B · SSE 流式对话
+          </p>
+        </div>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2">
+        <!-- 接口模式切换：便于测试 Express 代理(3001) 与直连 llama-server(8080) -->
+        <label for="api-mode" class="text-xs text-slate-500 dark:text-slate-400 hidden sm:inline">接入方式：</label>
+        <select
+          id="api-mode"
+          class="text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+          title="切换后端代理或直连 llama-server"
+        >
+          <option value="proxy" selected>Express 代理 (3001)</option>
+          <option value="direct">直连 llama-server (8080)</option>
+        </select>
+
+        <button
+          id="check-status-btn"
+          type="button"
+          class="text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-slate-100 dark:hover:bg-slate-800 transition"
+          title="检测模型服务连通性"
+        >
+          <span id="status-dot" class="inline-block w-2 h-2 rounded-full bg-slate-400 mr-1"></span>
+          <span id="status-text">检测服务</span>
+        </button>
+
+        <button
+          id="clear-btn"
+          type="button"
+          class="text-xs px-2.5 py-1.5 rounded-lg border border-slate-300 dark:border-slate-700 hover:bg-rose-50 hover:text-rose-600 dark:hover:bg-rose-950/40 dark:hover:text-rose-400 transition"
+        >
+          清空对话
+        </button>
+
+        <button
+          id="theme-toggle"
+          type="button"
+          class="text-xs px-2.5 py-1.5 rounded-lg bg-slate-200 dark:bg-slate-800 hover:bg-slate-300 dark:hover:bg-slate-700 transition"
+          aria-label="切换深色或浅色模式"
+        >
+          ☀️ 浅色模式
+        </button>
+      </div>
+    </header>
+
+    <!-- 参数配置区域 -->
+    <section class="params flex flex-wrap items-center justify-between gap-4 px-4 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm text-sm">
+      <div class="flex flex-wrap items-center gap-3 min-w-fit">
+        <label for="temperature" class="text-xs sm:text-sm font-medium whitespace-nowrap">
+          Temperature（0~1）：
+        </label>
+        <input
+          type="range"
+          id="temperature"
+          min="0"
+          max="1"
+          step="0.1"
+          value="0.7"
+          class="w-36 sm:w-44 accent-indigo-600 cursor-pointer"
+        />
+        <span id="temperature-value" class="text-xs font-mono px-2 py-0.5 rounded bg-indigo-50 dark:bg-indigo-950 text-indigo-600 dark:text-indigo-300">
+          0.7
+        </span>
+      </div>
+
+      <div class="flex items-center gap-2">
+        <label for="max-tokens" class="text-xs sm:text-sm font-medium whitespace-nowrap">
+          最大 Token 数：
+        </label>
+        <input
+          type="number"
+          id="max-tokens"
+          value="2048"
+          min="512"
+          max="4096"
+          step="128"
+          class="w-24 px-2.5 py-1 text-xs sm:text-sm rounded-lg border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+        />
+      </div>
+
+      <div class="text-xs text-slate-500 dark:text-slate-400">
+        当前轮数：<span id="turn-count" class="font-mono font-semibold">0</span>
+      </div>
+    </section>
+
+    <!-- 消息列表容器 -->
+    <main
+      id="message-list"
+      class="flex-1 overflow-y-auto p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm space-y-3"
+    >
+      <div id="empty-hint" class="h-full flex flex-col items-center justify-center text-center text-slate-400 dark:text-slate-500 px-4">
+        <p class="text-base font-medium mb-1">欢迎使用本地 LLM Chat 系统</p>
+        <p class="text-xs sm:text-sm">支持多轮上下文记忆、SSE 流式回复与实时参数调节。输入问题后按 Enter 或点击发送。</p>
+      </div>
+    </main>
+
+    <!-- 错误提示条 -->
+    <div
+      id="error-banner"
+      class="hidden px-4 py-2.5 rounded-xl bg-rose-50 dark:bg-rose-950/60 border border-rose-200 dark:border-rose-800 text-rose-700 dark:text-rose-300 text-xs sm:text-sm flex items-center justify-between gap-2"
+      role="alert"
+    >
+      <span id="error-text"></span>
+      <button id="error-close" type="button" class="text-xs underline hover:no-underline">关闭</button>
+    </div>
+
+    <!-- 输入区域 -->
+    <footer class="flex items-end gap-2.5 p-3 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+      <textarea
+        id="user-input"
+        rows="2"
+        placeholder="请输入问题（Enter 发送，Shift+Enter 换行）..."
+        class="flex-1 resize-none rounded-xl px-3.5 py-2.5 text-sm bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:outline-none focus:ring-2 focus:ring-indigo-500"
+      ></textarea>
+      <button
+        id="send-btn"
+        type="button"
+        class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:bg-slate-400 disabled:cursor-not-allowed text-white font-medium text-sm transition shadow-sm whitespace-nowrap"
+      >
+        发送
+      </button>
+    </footer>
+  </div>
+
+  <script src="chat.js"></script>
+</body>
+</html>
