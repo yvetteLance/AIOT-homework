@@ -1,6 +1,8 @@
 # 依赖与虚拟环境（通过 package.json / step0_setup_env.bat 恢复）
 **/node_modules/
 **/venv/
+**/.venv/
+**/chroma_db/
 **/__pycache__/
 *.py[cod]
 

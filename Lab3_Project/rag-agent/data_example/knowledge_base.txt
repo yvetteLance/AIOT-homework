@@ -1,0 +1,31 @@
+【AIOT 课程知识库 · 示例文档（供调试与基线验证）】
+
+一、RAG（检索增强生成）
+RAG（Retrieval-Augmented Generation，检索增强生成）是一种“先检索、后生成”的大模型应用架构。它通过把外部领域文档切片并存入向量数据库，在用户提问时先检索出语义最相似的若干文本片段作为参考上下文注入提示词，从而约束大模型仅依据真实资料作答，显著抑制大模型幻觉，并让回答有据可依、可溯源。
+RAG 的核心端到端流程包括七个步骤：① 文档加载（Document Loading）→ ② 文本分块（Chunking）→ ③ 嵌入向量化（Embedding）→ ④ 入库（Vector Store）→ ⑤ 语义检索（Retrieval）→ ⑥ 提示词组装（Prompt Augmentation）→ ⑦ 大模型生成（Generation）。
+
+二、llama.cpp 与 llama-server 推理服务
+llama.cpp 是轻量级的高性能本地大模型推理引擎，支持在普通电脑 CPU 以及 NVIDIA CUDA 等硬件上直接运行量化后的大模型。llama-server 是 llama.cpp 自带的 HTTP 服务程序，提供与 OpenAI 兼容的 /v1/chat/completions 接口。
+llama.cpp / llama-server 常用启动参数包括：
+- `-m <模型路径>`：指定本地 GGUF 模型文件路径；
+- `--host` 与 `--port`：指定监听地址与端口（例如 `--host 127.0.0.1 --port 8080` 或 `--host 0.0.0.0 --port 8080`）；
+- `-c <长度>`：指定上下文窗口长度（例如 `-c 4096`）；
+- `--jinja`：启用模型自带的 Jinja 对话模板；
+- `--reasoning off`：关闭推理思考模式，直接输出最终结果以减少耗时与截断风险。
+典型启动命令示例：`llama-server --host 0.0.0.0 --port 8080 -m model.gguf --jinja --reasoning off`
+
+三、GGUF 格式与 Q4_K_M 量化
+GGUF（GPT-Generated Unified Format）是 llama.cpp 生态专用的单文件模型封装格式，将模型权重、词表和元数据打包在一起，方便跨平台离线加载。Q4_K_M 是一种常用的 4-bit 混合中等精度量化方案，在大幅降低内存占用和提升 CPU 推理速度的同时，能够较好地保留原始模型的语义理解与指令遵循能力。
+
+四、Qwen3.5 系列模型
+Qwen3.5 是通义千问推出的新一代多规格开源模型家族，覆盖 0.8B、2B、9B、27B 等不同参数规模。其中 Qwen3.5-2B 在 4-bit（Q4_K_M）量化后体积约 1.2GB，在普通个人电脑 CPU 上即可流畅运行，适合本地开发与 RAG 问答验证。
+
+五、Chroma 向量数据库与文本分块
+Chroma 是一款轻量级开源向量数据库，支持本地目录持久化（PersistentClient）并内置 ONNX 语义嵌入模型（首次运行自动下载约 80MB），无需额外部署独立嵌入服务。
+为了在检索精度与上下文完整性之间取得平衡，文档入库前需要采用滑动窗口进行文本分块（如 chunk_size=500 字符，chunk_overlap=80 字符），并优先在换行段落边界处切分。
+
+六、ESP32 与 AIoT 随身设备
+乐鑫 ESP32 系列（包括经典 ESP32、ESP32-S3、ESP32-C3 等）广泛用于 AIoT 智能硬件开发。相比普通 ESP32，ESP32-S3 增加了面向神经网络与信号处理的 AI 向量扩展指令加速、原生 USB OTG 接口以及更多可用 GPIO，适合做语音唤醒、音频采集并与局域网网关（如 FastAPI + RAG + llama-server）联动实现端云协同或家庭网关智能体。
+
+七、TRAE IDE 辅助开发模式
+TRAE IDE 是一款支持 AI 协同编程的集成开发环境，提供 Chat 模式与 Builder 模式：Chat 模式适合解释代码逻辑（如滑动窗口分块算法）、分析报错与辅助迭代优化提示词模板；Builder 模式适合根据需求创建项目结构、修改多文件代码并结合终端完成自动化调试。
