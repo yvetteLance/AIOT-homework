@@ -1,0 +1,13 @@
+Flask>=2.3.3
+Flask-SocketIO>=5.3.6
+python-socketio>=5.8.0
+simple-websocket>=1.0.0
+requests>=2.31.0
+SpeechRecognition>=3.10.0
+pydub>=0.25.1
+edge-tts>=6.1.12
+python-dotenv>=1.0.0
+vosk>=0.3.45
+comtypes>=1.4.0
+webrtcvad-wheels>=2.0.10
+imageio-ffmpeg>=0.5.1

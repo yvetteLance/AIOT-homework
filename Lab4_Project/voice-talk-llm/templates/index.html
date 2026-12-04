@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>语音大模型交互系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body data-default-tts="{{ default_tts }}" data-default-model="{{ default_model }}">
+<div class="container">
+    <!-- 头部标题与状态 -->
+    <header class="header">
+        <div class="header-title">
+            <h1><i class="fas fa-microphone-alt"></i> 语音大模型交互助手</h1>
+            <span class="subtitle">Flask + WebSocket · llama.cpp · Vosk/SAPI</span>
+        </div>
+        <div class="header-right">
+            <div class="status" id="connectionStatus">
+                <span class="status-dot offline"></span> 未连接
+            </div>
+        </div>
+    </header>
+
+    <!-- 控制面板（步骤 7 优化：模型切换 / TTS 引擎 / VAD / 语速音量 / 清空记录） -->
+    <section class="toolbar">
+        <div class="tool-group">
+            <label for="modelSelect">模型：</label>
+            <select id="modelSelect">
+                <option value="qwen3.5-2b">Qwen3.5-2B</option>
+                <option value="qwen3.5-0.8b">Qwen3.5-0.8B（更轻更快）</option>
+            </select>
+        </div>
+
+        <div class="tool-group">
+            <label for="ttsSelect">语音合成：</label>
+            <select id="ttsSelect">
+                <option value="sapi">SAPI 本地（离线快）</option>
+                <option value="edge">Edge-TTS（在线高音质）</option>
+            </select>
+        </div>
+
+        <div class="tool-group">
+            <label for="rateRange">语速 <span id="rateVal">0</span>%</label>
+            <input type="range" id="rateRange" min="-50" max="50" step="10" value="0">
+        </div>
+
+        <div class="tool-group">
+            <label for="volRange">音量 <span id="volVal">100</span>%</label>
+            <input type="range" id="volRange" min="20" max="100" step="10" value="100">
+        </div>
+
+        <div class="tool-group checks">
+            <label><input type="checkbox" id="vadToggle" checked> VAD 静音过滤</label>
+            <label><input type="checkbox" id="autoplayToggle" checked> 自动播报</label>
+            <button id="clearBtn" class="btn-mini" type="button" title="清空本地与服务端对话历史">
+                <i class="fas fa-trash-alt"></i> 清空
+            </button>
+        </div>
+    </section>
+
+    <!-- 聊天消息区域 -->
+    <main class="chat-container" id="chatContainer">
+        <div class="message system-message">
+            <p>欢迎使用语音大模型交互系统！请输入文字或点击麦克风开始对话～</p>
+        </div>
+    </main>
+
+    <!-- 语音输入区域 -->
+    <section class="voice-input">
+        <button id="voiceBtn" class="btn voice-btn" type="button" title="点击开始/停止录音">
+            <i class="fas fa-microphone"></i>
+        </button>
+        <span id="voiceStatus">点击开始录音</span>
+        <input type="file" id="audioFileInput" accept="audio/*,.webm,.wav,.mp3,.ogg,.m4a" hidden>
+        <button id="uploadAudioBtn" class="btn-mini upload-audio-btn" type="button" title="选择本地语音文件（wav/webm/mp3/ogg）直接对话">
+            <i class="fas fa-file-audio"></i> 上传语音
+        </button>
+    </section>
+
+    <!-- 文本输入区域 -->
+    <section class="text-input-container">
+        <input type="text" id="textInput" placeholder="请输入文字消息，按 Enter 发送...">
+        <button id="sendBtn" class="btn send-btn" type="button">
+            <i class="fas fa-paper-plane"></i> 发送
+        </button>
+    </section>
+</div>
+
+<script src="https://cdn.socket.io/4.5.1/socket.io.min.js"></script>
+<script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

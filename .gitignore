@@ -22,6 +22,11 @@ Lab2_Project/lab2-ext-lora-finetune/data/train.csv
 Lab2_Project/lab2-ext-lora-finetune/output/lora-adapter/
 Lab2_Project/lab2-ext-lora-finetune/output/_checkpoints/
 
-# 系统临时文件
+# 系统临时文件与本地环境配置（仓库仅保留 .env.example）
+**/.env
+Lab4_Project/voice-talk-llm/static/audio/*.wav
+Lab4_Project/voice-talk-llm/static/audio/*.webm
+Lab4_Project/voice-talk-llm/static/audio/*.ogg
+Lab4_Project/voice-talk-llm/static/audio/*.mp3
 .DS_Store
 Thumbs.db
