@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Qwen3-VL 多模态 AI 交互系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<div class="container">
+    <header class="header">
+        <div>
+            <h1>Qwen3-VL 多模态 AI 交互系统</h1>
+            <p class="subtitle">llama.cpp (Qwen3-VL-2B + mmproj) · Whisper 离线识别 · Flask</p>
+        </div>
+        <div id="health-badge" class="health-badge checking">检测服务中...</div>
+    </header>
+
+    <!-- 图片上传与分辨率预设区域 -->
+    <section class="card upload-area">
+        <div class="section-head">
+            <label for="image-upload"><strong>1. 选择图片（JPG / PNG，≤10MB）：</strong></label>
+            <div class="size-picker">
+                <label for="image-size">图片尺寸：</label>
+                <select id="image-size">
+                    <option value="tiny">tiny (250×250)</option>
+                    <option value="small" selected>small (512×512)</option>
+                    <option value="medium">medium (768×768)</option>
+                    <option value="large">large (1024×1024)</option>
+                </select>
+            </div>
+        </div>
+        <div class="upload-row">
+            <input type="file" id="image-upload" accept="image/jpeg,image/png,.jpg,.jpeg,.png">
+            <button id="clear-img-btn" type="button" class="btn btn-ghost" hidden>清除图片</button>
+        </div>
+        <div class="preview-wrap" id="preview-wrap" hidden>
+            <img id="preview" class="preview-img" alt="上传图片预览">
+            <span id="image-meta" class="meta-tip"></span>
+        </div>
+    </section>
+
+    <!-- 语音输入与转写区域 -->
+    <section class="card voice-area">
+        <div class="voice-controls">
+            <strong>2. 语音输入（Whisper 离线转写）：</strong>
+            <button id="start-record" type="button" class="btn btn-primary">开始录音</button>
+            <button id="stop-record" type="button" class="btn btn-danger" disabled>停止录音</button>
+            <input type="file" id="audio-upload" accept="audio/*,.wav,.webm,.mp3,.ogg" hidden>
+            <button id="upload-audio-btn" type="button" class="btn btn-outline">上传音频转写</button>
+        </div>
+        <p class="voice-result">语音转文字结果：<span id="voice-text">（等待语音输入）</span></p>
+    </section>
+
+    <!-- 文本输入与发送 -->
+    <section class="card text-area">
+        <input type="text" id="user-prompt" placeholder="输入文本问题（可结合上传图片或语音转写内容）">
+        <label class="async-label" title="使用 /generate_async 与轮询获取结果">
+            <input type="checkbox" id="async-mode"> 异步处理
+        </label>
+        <button id="send-btn" type="button" class="btn btn-accent">发送请求</button>
+    </section>
+
+    <!-- AI 响应区域 -->
+    <section class="card response-area">
+        <div class="resp-head">
+            <h3>AI 响应结果</h3>
+            <span id="resp-meta" class="meta-tip"></span>
+        </div>
+        <div id="ai-response" class="response-box">请选择图片或输入问题后点击“发送请求”。</div>
+    </section>
+</div>
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

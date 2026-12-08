@@ -28,5 +28,7 @@ Lab4_Project/voice-talk-llm/static/audio/*.wav
 Lab4_Project/voice-talk-llm/static/audio/*.webm
 Lab4_Project/voice-talk-llm/static/audio/*.ogg
 Lab4_Project/voice-talk-llm/static/audio/*.mp3
+**/.ffmpeg_bin/
+Lab5_Project/qwen3-vl-demo/_*
 .DS_Store
 Thumbs.db
