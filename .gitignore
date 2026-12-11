@@ -30,5 +30,7 @@ Lab4_Project/voice-talk-llm/static/audio/*.ogg
 Lab4_Project/voice-talk-llm/static/audio/*.mp3
 **/.ffmpeg_bin/
 Lab5_Project/qwen3-vl-demo/_*
+Lab6_Project/tools/llama.cpp/
+Lab6_Project/tools/received.pcm
 .DS_Store
 Thumbs.db

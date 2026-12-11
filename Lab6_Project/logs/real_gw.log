@@ -1,0 +1,244 @@
+2026-12-12 06:08:17,569 INFO Lab5 网关启动 ws://0.0.0.0:8765  mode=real
+2026-12-12 06:08:19,816 INFO sherpa 流式模型已加载: models/sherpa
+2026-12-12 06:08:20,733 INFO server listening on 0.0.0.0:8765
+2026-12-12 06:08:21,024 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:07,563 INFO connection open
+2026-12-12 06:09:07,565 INFO 客户端连接: ('127.0.0.1', 56195)
+2026-12-12 06:09:07,565 INFO 设备接入: selfcheck (protocol=1.1)
+2026-12-12 06:09:07,670 INFO state idle -> thinking
+2026-12-12 06:09:07,671 INFO ASR[selfcheck]: 你好
+2026-12-12 06:09:07,671 INFO evt=asr dev=selfcheck turn=1 text=你好 asr_ms=0
+2026-12-12 06:09:07,678 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:08,044 INFO evt=llm_first dev=selfcheck turn=1 llm_ms=375
+2026-12-12 06:09:10,118 INFO evt=tts_first dev=selfcheck turn=1 first_audio_ms=2437
+2026-12-12 06:09:10,118 INFO state thinking -> speaking
+2026-12-12 06:09:11,987 INFO LLM 回复: 你好，有什么可以帮你的吗？
+2026-12-12 06:09:11,987 INFO evt=turn_end dev=selfcheck turn=1 bytes=65016 total_ms=4312
+2026-12-12 06:09:11,988 INFO state speaking -> idle
+2026-12-12 06:09:11,988 INFO connection closed
+2026-12-12 06:09:11,988 INFO 客户端断开: ('127.0.0.1', 56195) (selfcheck)
+2026-12-12 06:09:11,989 INFO connection open
+2026-12-12 06:09:11,989 INFO 客户端连接: ('127.0.0.1', 56209)
+2026-12-12 06:09:11,990 INFO 设备接入: selfcheck (protocol=1.1)
+2026-12-12 06:09:12,095 INFO state idle -> thinking
+2026-12-12 06:09:12,095 INFO ASR[selfcheck]: 你好
+2026-12-12 06:09:12,095 INFO evt=asr dev=selfcheck turn=1 text=你好 asr_ms=0
+2026-12-12 06:09:12,099 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:12,178 INFO evt=llm_first dev=selfcheck turn=1 llm_ms=78
+2026-12-12 06:09:13,112 INFO evt=tts_first dev=selfcheck turn=1 first_audio_ms=1015
+2026-12-12 06:09:13,112 INFO state thinking -> speaking
+2026-12-12 06:09:15,021 INFO LLM 回复: 你好，有什么可以帮你的吗？
+2026-12-12 06:09:15,022 INFO evt=turn_end dev=selfcheck turn=1 bytes=66874 total_ms=2922
+2026-12-12 06:09:15,022 INFO state speaking -> idle
+2026-12-12 06:09:15,023 INFO connection closed
+2026-12-12 06:09:15,023 INFO 客户端断开: ('127.0.0.1', 56209) (selfcheck)
+2026-12-12 06:09:26,532 INFO connection open
+2026-12-12 06:09:26,533 INFO 客户端连接: ('127.0.0.1', 56271)
+2026-12-12 06:09:26,533 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:09:28,168 INFO mic level=424 noise=120 state=idle manual=False
+2026-12-12 06:09:29,702 INFO mic level=1203 noise=120 state=idle manual=False
+2026-12-12 06:09:31,235 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:09:32,692 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:09:32,693 INFO state idle -> listening
+2026-12-12 06:09:32,693 INFO state listening -> thinking
+2026-12-12 06:09:32,693 INFO ASR[pc-sim]: 请用一句话介绍一下你自己
+2026-12-12 06:09:32,694 INFO evt=asr dev=pc-sim turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:09:32,697 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:32,755 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:09:32,852 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=155
+2026-12-12 06:09:33,838 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=1140
+2026-12-12 06:09:33,839 INFO state thinking -> speaking
+2026-12-12 06:09:34,136 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:09:38,046 INFO LLM 回复: 我是本地的中文语音助手，帮你回答问题和提供帮助。
+2026-12-12 06:09:38,046 INFO evt=turn_end dev=pc-sim turn=1 bytes=146380 total_ms=5359
+2026-12-12 06:09:38,047 INFO state speaking -> idle
+2026-12-12 06:09:38,047 INFO playback done: 恢复麦克风
+2026-12-12 06:09:38,048 INFO connection closed
+2026-12-12 06:09:38,048 INFO 客户端断开: ('127.0.0.1', 56271) (pc-sim)
+2026-12-12 06:09:38,290 INFO connection open
+2026-12-12 06:09:38,290 INFO 客户端连接: ('127.0.0.1', 56286)
+2026-12-12 06:09:38,291 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:09:39,915 INFO mic level=424 noise=120 state=idle manual=False
+2026-12-12 06:09:41,455 INFO mic level=1203 noise=120 state=idle manual=False
+2026-12-12 06:09:42,989 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:09:44,446 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:09:44,446 INFO state idle -> listening
+2026-12-12 06:09:44,446 INFO state listening -> thinking
+2026-12-12 06:09:44,446 INFO ASR[pc-sim]: 请用一句话介绍一下你自己
+2026-12-12 06:09:44,446 INFO evt=asr dev=pc-sim turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:09:44,450 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:44,508 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:09:44,558 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=109
+2026-12-12 06:09:45,467 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=1030
+2026-12-12 06:09:45,467 INFO state thinking -> speaking
+2026-12-12 06:09:45,917 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:09:49,160 INFO LLM 回复: 我是本地局域网里的中文语音助手，帮你说话。
+2026-12-12 06:09:49,161 INFO evt=turn_end dev=pc-sim turn=1 bytes=129662 total_ms=4719
+2026-12-12 06:09:49,161 INFO state speaking -> idle
+2026-12-12 06:09:49,161 INFO playback done: 恢复麦克风
+2026-12-12 06:09:49,162 INFO connection closed
+2026-12-12 06:09:49,162 INFO 客户端断开: ('127.0.0.1', 56286) (pc-sim)
+2026-12-12 06:09:49,404 INFO connection open
+2026-12-12 06:09:49,405 INFO 客户端连接: ('127.0.0.1', 56302)
+2026-12-12 06:09:49,405 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:09:51,015 INFO mic level=424 noise=120 state=idle manual=False
+2026-12-12 06:09:52,548 INFO mic level=1203 noise=120 state=idle manual=False
+2026-12-12 06:09:54,082 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:09:55,536 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:09:55,536 INFO state idle -> listening
+2026-12-12 06:09:55,536 INFO state listening -> thinking
+2026-12-12 06:09:55,536 INFO ASR[pc-sim]: 请用一句话介绍一下你自己
+2026-12-12 06:09:55,537 INFO evt=asr dev=pc-sim turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:09:55,540 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:09:55,596 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:09:55,830 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=296
+2026-12-12 06:09:56,795 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=1264
+2026-12-12 06:09:56,795 INFO state thinking -> speaking
+2026-12-12 06:09:56,977 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:10:00,266 INFO LLM 回复: 我是本地的中文语音助手，帮你说话和做事。
+2026-12-12 06:10:00,267 INFO evt=turn_end dev=pc-sim turn=1 bytes=121116 total_ms=4734
+2026-12-12 06:10:00,267 INFO state speaking -> idle
+2026-12-12 06:10:00,268 INFO playback done: 恢复麦克风
+2026-12-12 06:10:00,268 INFO connection closed
+2026-12-12 06:10:00,268 INFO 客户端断开: ('127.0.0.1', 56302) (pc-sim)
+2026-12-12 06:10:00,484 INFO connection open
+2026-12-12 06:10:00,484 INFO 客户端连接: ('127.0.0.1', 56311)
+2026-12-12 06:10:00,484 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:10:02,091 INFO mic level=3150 noise=120 state=idle manual=False
+2026-12-12 06:10:03,624 INFO mic level=3011 noise=120 state=idle manual=False
+2026-12-12 06:10:05,157 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:10:06,615 INFO 流式断句: 看看这是什么颜色和文字
+2026-12-12 06:10:06,615 INFO state idle -> listening
+2026-12-12 06:10:06,616 INFO state listening -> thinking
+2026-12-12 06:10:06,616 INFO ASR[pc-sim]: 看看这是什么颜色和文字
+2026-12-12 06:10:06,616 INFO evt=asr dev=pc-sim turn=1 text=看看这是什么颜色和文字 asr_ms=0
+2026-12-12 06:10:06,618 INFO evt=capture dev=pc-sim turn=1 result=ok bytes=26433
+2026-12-12 06:10:06,631 INFO HTTP Request: POST http://127.0.0.1:8081/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:10:06,674 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:10:07,405 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=797
+2026-12-12 06:10:08,091 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:10:08,463 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=1844
+2026-12-12 06:10:08,464 INFO state thinking -> speaking
+2026-12-12 06:10:21,375 INFO LLM 回复: 图片中有蓝色方块、红色球体和一个绿色边框的文本框。蓝色方块上写着“BLUE BOX”，红色球体上写着“RED BALL”，绿色框里写着“ESP32-S3 Mini Lab 6 OK”。
+2026-12-12 06:10:21,376 INFO evt=turn_end dev=pc-sim turn=1 bytes=413874 total_ms=14764
+2026-12-12 06:10:21,376 INFO state speaking -> idle
+2026-12-12 06:10:21,376 INFO playback done: 恢复麦克风
+2026-12-12 06:10:21,376 INFO connection closed
+2026-12-12 06:10:21,376 INFO 客户端断开: ('127.0.0.1', 56311) (pc-sim)
+2026-12-12 06:10:21,620 INFO connection open
+2026-12-12 06:10:21,621 INFO 客户端连接: ('127.0.0.1', 56335)
+2026-12-12 06:10:21,621 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:10:23,234 INFO mic level=424 noise=120 state=idle manual=False
+2026-12-12 06:10:24,771 INFO mic level=1203 noise=120 state=idle manual=False
+2026-12-12 06:10:26,306 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:10:27,766 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:10:27,766 INFO state idle -> listening
+2026-12-12 06:10:27,766 INFO state listening -> thinking
+2026-12-12 06:10:27,766 INFO ASR[pc-sim]: 请用一句话介绍一下你自己
+2026-12-12 06:10:27,766 INFO evt=asr dev=pc-sim turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:10:27,771 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:10:27,828 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:10:28,050 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=280
+2026-12-12 06:10:28,954 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=1187
+2026-12-12 06:10:28,954 INFO state thinking -> speaking
+2026-12-12 06:10:29,231 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:10:29,262 INFO evt=abort dev=pc-sim turn=1
+2026-12-12 06:10:29,263 INFO state speaking -> idle
+2026-12-12 06:10:29,263 INFO evt=turn_end dev=pc-sim turn=1 bytes=12800 total_ms=1483
+2026-12-12 06:10:29,599 INFO connection closed
+2026-12-12 06:10:29,599 INFO 客户端断开: ('127.0.0.1', 56335) (pc-sim)
+2026-12-12 06:10:36,270 INFO connection open
+2026-12-12 06:10:36,271 INFO 客户端连接: ('127.0.0.1', 56355)
+2026-12-12 06:10:36,272 INFO 设备接入: sim-ptt (protocol=1.1)
+2026-12-12 06:10:36,272 INFO state idle -> listening
+2026-12-12 06:10:36,304 INFO mic level=425 noise=120 state=listening manual=True
+2026-12-12 06:10:36,349 INFO mic level=1204 noise=120 state=listening manual=True
+2026-12-12 06:10:36,406 INFO state listening -> thinking
+2026-12-12 06:10:36,408 INFO ASR[sim-ptt]: 请用一句话介绍一下你
+2026-12-12 06:10:36,408 INFO evt=asr dev=sim-ptt turn=1 text=请用一句话介绍一下你 asr_ms=0
+2026-12-12 06:10:36,411 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:10:36,597 INFO evt=llm_first dev=sim-ptt turn=1 llm_ms=186
+2026-12-12 06:10:37,575 INFO evt=tts_first dev=sim-ptt turn=1 first_audio_ms=1155
+2026-12-12 06:10:37,575 INFO state thinking -> speaking
+2026-12-12 06:10:41,654 INFO LLM 回复: 我是一个中文语音助手，可以帮助你说话和做事情。
+2026-12-12 06:10:41,654 INFO evt=turn_end dev=sim-ptt turn=1 bytes=141550 total_ms=5250
+2026-12-12 06:10:41,654 INFO state speaking -> idle
+2026-12-12 06:10:41,654 INFO playback done: 恢复麦克风
+2026-12-12 06:10:41,654 INFO connection closed
+2026-12-12 06:10:41,655 INFO 客户端断开: ('127.0.0.1', 56355) (sim-ptt)
+2026-12-12 06:11:43,792 INFO connection open
+2026-12-12 06:11:43,793 INFO 客户端连接: ('127.0.0.1', 56433)
+2026-12-12 06:11:43,793 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:11:45,399 INFO mic level=425 noise=120 state=idle manual=False
+2026-12-12 06:11:46,936 INFO mic level=1204 noise=120 state=idle manual=False
+2026-12-12 06:11:48,469 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:11:49,928 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:11:49,928 INFO state idle -> listening
+2026-12-12 06:11:49,928 INFO state listening -> thinking
+2026-12-12 06:11:49,928 INFO ASR[sec7-test]: 请用一句话介绍一下你自己
+2026-12-12 06:11:49,928 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:11:49,932 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:11:49,991 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:11:50,204 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=281
+2026-12-12 06:11:51,179 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1250
+2026-12-12 06:11:51,180 INFO state thinking -> speaking
+2026-12-12 06:11:51,389 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:11:55,297 INFO LLM 回复: 我是本地局域网的中文语音助手，帮你回答问题。
+2026-12-12 06:11:55,298 INFO evt=turn_end dev=sec7-test turn=1 bytes=143408 total_ms=5375
+2026-12-12 06:11:55,298 INFO state speaking -> idle
+2026-12-12 06:11:55,299 INFO playback done: 恢复麦克风
+2026-12-12 06:11:55,299 INFO connection closed
+2026-12-12 06:11:55,299 INFO 客户端断开: ('127.0.0.1', 56433) (sec7-test)
+2026-12-12 06:11:55,300 INFO connection open
+2026-12-12 06:11:55,301 INFO 客户端连接: ('127.0.0.1', 56452)
+2026-12-12 06:11:55,301 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:11:56,910 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:11:58,442 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:11:58,486 INFO 流式断句: 请问
+2026-12-12 06:11:58,487 INFO state idle -> listening
+2026-12-12 06:11:58,487 INFO state listening -> thinking
+2026-12-12 06:11:58,487 INFO ASR[sec7-test]: 请问
+2026-12-12 06:11:58,487 INFO evt=asr dev=sec7-test turn=1 text=请问 asr_ms=0
+2026-12-12 06:11:58,491 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:11:58,804 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=312
+2026-12-12 06:11:59,708 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1219
+2026-12-12 06:11:59,709 INFO state thinking -> speaking
+2026-12-12 06:11:59,927 INFO mic level=844 noise=120 state=speaking manual=False
+2026-12-12 06:12:01,432 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:12:01,711 INFO LLM 回复: 你好，有什么可以帮你的吗？
+2026-12-12 06:12:01,712 INFO evt=turn_end dev=sec7-test turn=1 bytes=69846 total_ms=3219
+2026-12-12 06:12:01,712 INFO state speaking -> idle
+2026-12-12 06:12:01,712 INFO playback done: 恢复麦克风
+2026-12-12 06:12:02,974 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:04,260 INFO connection closed
+2026-12-12 06:12:04,260 INFO 客户端断开: ('127.0.0.1', 56452) (sec7-test)
+2026-12-12 06:12:31,460 INFO connection open
+2026-12-12 06:12:31,460 INFO 客户端连接: ('127.0.0.1', 56524)
+2026-12-12 06:12:31,460 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:12:33,071 INFO mic level=857 noise=120 state=idle manual=False
+2026-12-12 06:12:34,613 INFO mic level=436 noise=120 state=idle manual=False
+2026-12-12 06:12:36,149 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:36,624 INFO 流式断句: 看看这里有什么东西
+2026-12-12 06:12:36,625 INFO state idle -> listening
+2026-12-12 06:12:36,625 INFO state listening -> thinking
+2026-12-12 06:12:36,625 INFO ASR[sec7-test]: 看看这里有什么东西
+2026-12-12 06:12:36,625 INFO evt=asr dev=sec7-test turn=1 text=看看这里有什么东西 asr_ms=0
+2026-12-12 06:12:36,627 INFO evt=capture dev=sec7-test turn=1 result=ok bytes=26433
+2026-12-12 06:12:36,628 ERROR Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\linlin\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\asyncio\events.py", line 84, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\linlin\AppData\Roaming\uv\python\cpython-3.11-windows-x86_64-none\Lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] 远程主机强迫关闭了一个现有的连接。
+2026-12-12 06:12:36,663 INFO HTTP Request: POST http://127.0.0.1:8081/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:36,896 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=266
+2026-12-12 06:12:38,054 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1422
+2026-12-12 06:12:38,055 INFO state thinking -> speaking
+2026-12-12 06:12:44,410 INFO LLM 回复: 图片中有蓝色方块、红色球和一个写着“ESP32-S3 Mini Lab 6 OK”的绿色框。
+2026-12-12 06:12:44,410 INFO evt=turn_end dev=sec7-test turn=1 bytes=221054 total_ms=7782
+2026-12-12 06:12:44,410 INFO state speaking -> idle
+2026-12-12 06:12:44,411 INFO playback done: 恢复麦克风
+2026-12-12 06:12:44,411 INFO connection closed
+2026-12-12 06:12:44,411 INFO 客户端断开: ('127.0.0.1', 56524) (sec7-test)

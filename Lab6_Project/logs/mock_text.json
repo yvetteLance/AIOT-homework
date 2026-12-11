@@ -1,0 +1,280 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 72000,
+  "events": [
+    {
+      "t": 0.025,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "mock",
+      "protocol_version": "1.1",
+      "asr_engine": "mock",
+      "tts_engine": "mock"
+    },
+    {
+      "t": 0.126,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 0.126,
+      "type": "asr",
+      "text": "你好",
+      "final": true
+    },
+    {
+      "t": 0.126,
+      "type": "delta",
+      "text": "你"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "好"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "我"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "是"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "运"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "行"
+    },
+    {
+      "t": 0.127,
+      "type": "delta",
+      "text": "在"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "局"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "域"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "网"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "里"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "的"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "本"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "地"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "助"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "手"
+    },
+    {
+      "t": 0.128,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 0.129,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 0.129,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 0.129,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 0.963,
+      "type": "delta",
+      "text": "现"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "在"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "是"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "模"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "拟"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "模"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "式"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "语"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "音"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "链"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "路"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "已"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "经"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "连"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "通"
+    },
+    {
+      "t": 0.964,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 1.755,
+      "type": "delta",
+      "text": "你"
+    },
+    {
+      "t": 1.755,
+      "type": "delta",
+      "text": "可"
+    },
+    {
+      "t": 1.755,
+      "type": "delta",
+      "text": "以"
+    },
+    {
+      "t": 1.755,
+      "type": "delta",
+      "text": "继"
+    },
+    {
+      "t": 1.755,
+      "type": "delta",
+      "text": "续"
+    },
+    {
+      "t": 1.756,
+      "type": "delta",
+      "text": "向"
+    },
+    {
+      "t": 1.756,
+      "type": "delta",
+      "text": "我"
+    },
+    {
+      "t": 1.756,
+      "type": "delta",
+      "text": "提"
+    },
+    {
+      "t": 1.756,
+      "type": "delta",
+      "text": "问"
+    },
+    {
+      "t": 1.756,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 2.215,
+      "type": "tts_end"
+    },
+    {
+      "t": 2.216,
+      "type": "client_playback_done"
+    },
+    {
+      "t": 2.216,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

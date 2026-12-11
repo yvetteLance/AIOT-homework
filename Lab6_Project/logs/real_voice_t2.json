@@ -1,0 +1,125 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 129662,
+  "events": [
+    {
+      "t": 0.028,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "real",
+      "protocol_version": "1.1",
+      "asr_engine": "sherpa",
+      "tts_engine": "piper"
+    },
+    {
+      "t": 6.183,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 6.184,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 6.185,
+      "type": "asr",
+      "text": "请用一句话介绍一下你自己",
+      "final": true
+    },
+    {
+      "t": 6.295,
+      "type": "delta",
+      "text": "我是"
+    },
+    {
+      "t": 6.302,
+      "type": "delta",
+      "text": "本地"
+    },
+    {
+      "t": 6.31,
+      "type": "delta",
+      "text": "局"
+    },
+    {
+      "t": 6.317,
+      "type": "delta",
+      "text": "域"
+    },
+    {
+      "t": 6.325,
+      "type": "delta",
+      "text": "网"
+    },
+    {
+      "t": 6.332,
+      "type": "delta",
+      "text": "里的"
+    },
+    {
+      "t": 6.339,
+      "type": "delta",
+      "text": "中文"
+    },
+    {
+      "t": 6.347,
+      "type": "delta",
+      "text": "语音"
+    },
+    {
+      "t": 6.354,
+      "type": "delta",
+      "text": "助手"
+    },
+    {
+      "t": 6.362,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 6.369,
+      "type": "delta",
+      "text": "帮你"
+    },
+    {
+      "t": 6.378,
+      "type": "delta",
+      "text": "说话"
+    },
+    {
+      "t": 6.385,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 7.204,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 7.204,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 7.204,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 10.898,
+      "type": "tts_end"
+    },
+    {
+      "t": 10.898,
+      "type": "client_playback_done"
+    },
+    {
+      "t": 10.898,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

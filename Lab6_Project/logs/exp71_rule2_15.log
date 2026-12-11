@@ -1,0 +1,55 @@
+2026-12-12 06:12:04,444 INFO Lab5 网关启动 ws://0.0.0.0:8766  mode=real
+2026-12-12 06:12:05,419 INFO server listening on 0.0.0.0:8766
+2026-12-12 06:12:05,546 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:05,795 INFO connection open
+2026-12-12 06:12:05,815 INFO sherpa 流式模型已加载: models/sherpa
+2026-12-12 06:12:05,815 INFO 客户端连接: ('127.0.0.1', 56465)
+2026-12-12 06:12:05,815 INFO 设备接入: probe@127.0.0.1 (protocol=1.1)
+2026-12-12 06:12:05,816 INFO connection closed
+2026-12-12 06:12:05,816 INFO 客户端断开: ('127.0.0.1', 56465) (probe@127.0.0.1)
+2026-12-12 06:12:05,818 INFO connection open
+2026-12-12 06:12:05,818 INFO 客户端连接: ('127.0.0.1', 56469)
+2026-12-12 06:12:05,818 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:12:07,438 INFO mic level=425 noise=120 state=idle manual=False
+2026-12-12 06:12:08,943 INFO mic level=1204 noise=120 state=idle manual=False
+2026-12-12 06:12:10,483 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:12,022 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:12,931 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:12:12,931 INFO state idle -> listening
+2026-12-12 06:12:12,931 INFO state listening -> thinking
+2026-12-12 06:12:12,931 INFO ASR[sec7-test]: 请用一句话介绍一下你自己
+2026-12-12 06:12:12,932 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:12:12,942 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:13,169 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=235
+2026-12-12 06:12:13,455 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:12:14,838 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1906
+2026-12-12 06:12:14,838 INFO state thinking -> speaking
+2026-12-12 06:12:19,331 INFO LLM 回复: 我是本地局域网里的中文语音助手，帮你解答问题。
+2026-12-12 06:12:19,332 INFO evt=turn_end dev=sec7-test turn=1 bytes=155296 total_ms=6406
+2026-12-12 06:12:19,332 INFO state speaking -> idle
+2026-12-12 06:12:19,332 INFO playback done: 恢复麦克风
+2026-12-12 06:12:19,332 INFO connection closed
+2026-12-12 06:12:19,332 INFO 客户端断开: ('127.0.0.1', 56469) (sec7-test)
+2026-12-12 06:12:19,334 INFO connection open
+2026-12-12 06:12:19,334 INFO 客户端连接: ('127.0.0.1', 56501)
+2026-12-12 06:12:19,334 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:12:20,941 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:22,479 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:24,016 INFO mic level=844 noise=120 state=idle manual=False
+2026-12-12 06:12:25,548 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:27,080 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:27,433 INFO 流式断句: 请问今天天气怎么样
+2026-12-12 06:12:27,433 INFO state idle -> listening
+2026-12-12 06:12:27,434 INFO state listening -> thinking
+2026-12-12 06:12:27,434 INFO ASR[sec7-test]: 请问今天天气怎么样
+2026-12-12 06:12:27,434 INFO evt=asr dev=sec7-test turn=1 text=请问今天天气怎么样 asr_ms=0
+2026-12-12 06:12:27,438 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:27,589 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=156
+2026-12-12 06:12:28,517 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1094
+2026-12-12 06:12:28,517 INFO state thinking -> speaking
+2026-12-12 06:12:31,441 INFO LLM 回复: 今天天气晴朗，适合出去活动。
+2026-12-12 06:12:31,443 INFO evt=turn_end dev=sec7-test turn=1 bytes=101054 total_ms=4015
+2026-12-12 06:12:31,443 INFO state speaking -> idle
+2026-12-12 06:12:31,443 INFO playback done: 恢复麦克风
+2026-12-12 06:12:31,443 INFO connection closed
+2026-12-12 06:12:31,443 INFO 客户端断开: ('127.0.0.1', 56501) (sec7-test)

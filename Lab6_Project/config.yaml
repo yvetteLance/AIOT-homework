@@ -1,0 +1,105 @@
+server:
+  host: 0.0.0.0
+  port: 8765
+  mock: false            # true 时不加载任何模型，用内置模拟引擎，便于先跑通链路
+  sample_rate: 16000     # 上行麦克风与下行 TTS 统一 16 kHz / 16 bit / 单声道
+  allowed_devices: []    # 允许接入的设备 IP 白名单，留空表示不限制
+  shared_secret: ""      # 可选：设备 hello 需携带相同 secret（固件侧用 LAB5_SHARED_SECRET）
+  protocol_version: "1.1"   # 网关协议版本，随 ready 下发给设备
+
+asr:
+  engine: sherpa           # sherpa（流式，免音量阈值） | faster-whisper | mock
+  model_dir: models/sherpa
+  rule1_silence: 2.4       # 尚未识别出文字时，静音多久算一句结束
+  rule2_silence: 0.8       # 已有文字后，静音多久断句
+  max_utterance: 15.0      # 单句最长秒数
+  num_threads: 2
+  # 以下为回退 faster-whisper 时的配置
+  model: small             # tiny / base / small / medium
+  device: cpu              # cuda | cpu（与视觉模型共用 GPU 时会争显存，ASR 放 CPU 更稳）
+  compute_type: int8
+  language: zh
+  beam_size: 1
+  download_root: models/whisper
+  vad: true                     # Silero VAD：过滤静音/噪声片段，减少幻觉
+  vad_parameters:
+    threshold: 0.35             # 越低越容易判为语音，偏轻的短句建议 0.3~0.4
+    min_speech_duration_ms: 200
+    min_silence_duration_ms: 250
+    speech_pad_ms: 60
+
+tts:
+  engine: piper            # piper | sapi | mock
+  voice: models/piper/zh_CN-huayan-medium.onnx
+  speed: 1.0
+  sample_rate: 16000
+
+llm:
+  base_url: http://127.0.0.1:8080/v1     # 独立文本模型 Qwen3-1.7B
+  api_key: sk-local
+  model: qwen3-1.7b
+  temperature: 0.6
+  max_tokens: 256
+  system_prompt: >-
+    你是一个运行在本地局域网里的中文语音助手。回答要口语化、简短，控制在两句话以内，
+    不要使用 Markdown、列表或表情符号，因为答案会被直接朗读。
+    /no_think
+
+vision:
+  base_url: http://127.0.0.1:8081/v1
+  api_key: sk-local
+  model: qwen3-vl-2b-instruct
+  max_tokens: 256
+  system_prompt: >-
+    你是视觉助手。请用一句到两句中文，直接描述图片内容或回答用户关于图片的问题，不要使用 Markdown。
+  # 语音里命中这些词时自动请求设备拍照（不需要按按键）
+  hints:
+    - 看到
+    - 看见
+    - 看看
+    - 看一下
+    - 瞧
+    - 拍一张
+    - 拍张
+    - 拍照
+    - 画面
+    - 图片
+    - 照片
+    - 镜头
+    - 摄像头
+    - 相机
+    - 屏幕
+    - 什么颜色
+    - 颜色
+    - 几个人
+    - 有没有人
+    - 有谁
+    - 谁在
+    - 什么字
+    - 写的什么
+    - 上面写
+    - 长什么样
+    - 穿什么
+    - 在做什么
+    - 在干什么
+    - 手里
+    - 拿着
+    - 桌上
+    - 前面有
+    - 面前
+    - 周围
+    - 环境
+    - 这是什么
+    - 这个是
+    - 那是什么
+
+vad:
+  frame_ms: 20
+  start_threshold: 550        # 起始判定 RMS（16 bit PCM）；仅非流式 ASR（faster-whisper / mock）使用
+  speech_start_frames: 3
+  silence_ms: 700
+  min_speech_ms: 300
+  max_utterance_ms: 15000
+
+logging:
+  metrics: true          # 输出 key=value 轮次指标与退出汇总

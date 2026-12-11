@@ -1,0 +1,58 @@
+2026-12-12 06:13:10,319 INFO Lab5 网关启动 ws://0.0.0.0:8767  mode=real
+2026-12-12 06:13:11,237 INFO server listening on 0.0.0.0:8767
+2026-12-12 06:13:11,381 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:11,645 INFO connection open
+2026-12-12 06:13:11,793 INFO 客户端连接: ('127.0.0.1', 56579)
+2026-12-12 06:13:11,793 INFO 设备接入: probe@127.0.0.1 (protocol=1.1)
+2026-12-12 06:13:11,794 INFO connection closed
+2026-12-12 06:13:11,794 INFO 客户端断开: ('127.0.0.1', 56579) (probe@127.0.0.1)
+2026-12-12 06:13:14,810 INFO connection open
+2026-12-12 06:13:14,810 INFO 客户端连接: ('127.0.0.1', 56590)
+2026-12-12 06:13:14,811 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:13:15,560 INFO state idle -> listening
+2026-12-12 06:13:16,421 INFO mic level=425 noise=142 state=listening manual=False
+2026-12-12 06:13:17,943 INFO mic level=1204 noise=207 state=listening manual=False
+2026-12-12 06:13:19,477 INFO mic level=0 noise=249 state=listening manual=False
+2026-12-12 06:13:19,970 INFO 流式断句(VAD): 2940 ms (94080 bytes)
+2026-12-12 06:13:19,970 INFO state listening -> thinking
+2026-12-12 06:13:19,970 INFO Processing audio with duration 00:02.940
+2026-12-12 06:13:20,181 INFO VAD filter removed 00:00.388 of audio
+2026-12-12 06:13:21,023 INFO mic level=0 noise=104 state=thinking manual=False
+2026-12-12 06:13:21,598 INFO ASR[sec7-test]: 请用一句话介绍一下你自己。
+2026-12-12 06:13:21,598 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己。 asr_ms=1625
+2026-12-12 06:13:21,609 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:21,963 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=1985
+2026-12-12 06:13:22,409 INFO mic level=0 noise=104 state=thinking manual=False
+2026-12-12 06:13:23,834 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=3860
+2026-12-12 06:13:23,835 INFO state thinking -> speaking
+2026-12-12 06:13:27,883 INFO LLM 回复: 我是本地局域网里的中文语音助手，随时为你服务。
+2026-12-12 06:13:27,883 INFO evt=turn_end dev=sec7-test turn=1 bytes=140806 total_ms=7905
+2026-12-12 06:13:27,883 INFO state speaking -> idle
+2026-12-12 06:13:27,883 INFO playback done: 恢复麦克风
+2026-12-12 06:13:27,884 INFO connection closed
+2026-12-12 06:13:27,884 INFO 客户端断开: ('127.0.0.1', 56590) (sec7-test)
+2026-12-12 06:13:27,886 INFO connection open
+2026-12-12 06:13:27,886 INFO 客户端连接: ('127.0.0.1', 56628)
+2026-12-12 06:13:27,886 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:13:28,636 INFO state idle -> listening
+2026-12-12 06:13:29,494 INFO mic level=425 noise=142 state=listening manual=False
+2026-12-12 06:13:31,033 INFO mic level=1204 noise=207 state=listening manual=False
+2026-12-12 06:13:32,564 INFO mic level=0 noise=249 state=listening manual=False
+2026-12-12 06:13:33,058 INFO 流式断句(VAD): 2940 ms (94080 bytes)
+2026-12-12 06:13:33,058 INFO state listening -> thinking
+2026-12-12 06:13:33,059 INFO Processing audio with duration 00:02.940
+2026-12-12 06:13:33,063 INFO VAD filter removed 00:00.388 of audio
+2026-12-12 06:13:34,110 INFO mic level=0 noise=104 state=thinking manual=False
+2026-12-12 06:13:34,434 INFO ASR[sec7-test]: 请用一句话介绍一下你自己。
+2026-12-12 06:13:34,434 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己。 asr_ms=1375
+2026-12-12 06:13:34,439 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:34,766 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=1719
+2026-12-12 06:13:35,579 INFO mic level=0 noise=104 state=thinking manual=False
+2026-12-12 06:13:35,700 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=2640
+2026-12-12 06:13:35,700 INFO state thinking -> speaking
+2026-12-12 06:13:39,467 INFO LLM 回复: 我是一个中文语音助手，可以帮你说话和做事。
+2026-12-12 06:13:39,467 INFO evt=turn_end dev=sec7-test turn=1 bytes=130776 total_ms=6421
+2026-12-12 06:13:39,468 INFO state speaking -> idle
+2026-12-12 06:13:39,468 INFO playback done: 恢复麦克风
+2026-12-12 06:13:39,469 INFO connection closed
+2026-12-12 06:13:39,469 INFO 客户端断开: ('127.0.0.1', 56628) (sec7-test)

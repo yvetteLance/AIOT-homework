@@ -1,0 +1,115 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 12800,
+  "events": [
+    {
+      "t": 0.032,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "real",
+      "protocol_version": "1.1",
+      "asr_engine": "sherpa",
+      "tts_engine": "piper"
+    },
+    {
+      "t": 6.177,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 6.178,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 6.179,
+      "type": "asr",
+      "text": "请用一句话介绍一下你自己",
+      "final": true
+    },
+    {
+      "t": 6.461,
+      "type": "delta",
+      "text": "我是"
+    },
+    {
+      "t": 6.469,
+      "type": "delta",
+      "text": "本地"
+    },
+    {
+      "t": 6.477,
+      "type": "delta",
+      "text": "的"
+    },
+    {
+      "t": 6.485,
+      "type": "delta",
+      "text": "中文"
+    },
+    {
+      "t": 6.493,
+      "type": "delta",
+      "text": "语音"
+    },
+    {
+      "t": 6.501,
+      "type": "delta",
+      "text": "助手"
+    },
+    {
+      "t": 6.509,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 6.519,
+      "type": "delta",
+      "text": "随时"
+    },
+    {
+      "t": 6.527,
+      "type": "delta",
+      "text": "为你"
+    },
+    {
+      "t": 6.534,
+      "type": "delta",
+      "text": "服务"
+    },
+    {
+      "t": 6.542,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 7.364,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 7.364,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 7.364,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 7.672,
+      "type": "client_abort"
+    },
+    {
+      "t": 7.673,
+      "type": "playback_stop"
+    },
+    {
+      "t": 7.673,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

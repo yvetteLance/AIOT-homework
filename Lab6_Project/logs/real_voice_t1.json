@@ -1,0 +1,130 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 146380,
+  "events": [
+    {
+      "t": 0.026,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "real",
+      "protocol_version": "1.1",
+      "asr_engine": "sherpa",
+      "tts_engine": "piper"
+    },
+    {
+      "t": 6.187,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 6.187,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 6.188,
+      "type": "asr",
+      "text": "请用一句话介绍一下你自己",
+      "final": true
+    },
+    {
+      "t": 6.345,
+      "type": "delta",
+      "text": "我是"
+    },
+    {
+      "t": 6.354,
+      "type": "delta",
+      "text": "本地"
+    },
+    {
+      "t": 6.365,
+      "type": "delta",
+      "text": "的"
+    },
+    {
+      "t": 6.374,
+      "type": "delta",
+      "text": "中文"
+    },
+    {
+      "t": 6.383,
+      "type": "delta",
+      "text": "语音"
+    },
+    {
+      "t": 6.394,
+      "type": "delta",
+      "text": "助手"
+    },
+    {
+      "t": 6.402,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 6.41,
+      "type": "delta",
+      "text": "帮你"
+    },
+    {
+      "t": 6.422,
+      "type": "delta",
+      "text": "回答"
+    },
+    {
+      "t": 6.432,
+      "type": "delta",
+      "text": "问题"
+    },
+    {
+      "t": 6.441,
+      "type": "delta",
+      "text": "和"
+    },
+    {
+      "t": 6.45,
+      "type": "delta",
+      "text": "提供"
+    },
+    {
+      "t": 6.461,
+      "type": "delta",
+      "text": "帮助"
+    },
+    {
+      "t": 6.469,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 7.332,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 7.332,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 7.332,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 11.54,
+      "type": "tts_end"
+    },
+    {
+      "t": 11.54,
+      "type": "client_playback_done"
+    },
+    {
+      "t": 11.54,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

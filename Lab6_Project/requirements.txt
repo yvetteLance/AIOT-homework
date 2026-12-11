@@ -1,0 +1,13 @@
+# lab5 服务端依赖（按需安装：mock 模式只需 websockets numpy pyyaml）
+websockets>=13.0
+numpy>=1.26
+PyYAML>=6.0
+soundfile>=0.12
+scipy>=1.11
+aiohttp>=3.9
+
+# 真实模型链路（可选）
+faster-whisper>=1.0.3
+openai>=1.40
+piper-tts>=1.2.0
+pyttsx3>=2.90          # SAPI 兜底 TTS（Windows）

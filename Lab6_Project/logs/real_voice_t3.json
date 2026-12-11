@@ -1,0 +1,120 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 121116,
+  "events": [
+    {
+      "t": 0.024,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "real",
+      "protocol_version": "1.1",
+      "asr_engine": "sherpa",
+      "tts_engine": "piper"
+    },
+    {
+      "t": 6.155,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 6.155,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 6.156,
+      "type": "asr",
+      "text": "请用一句话介绍一下你自己",
+      "final": true
+    },
+    {
+      "t": 6.45,
+      "type": "delta",
+      "text": "我是"
+    },
+    {
+      "t": 6.459,
+      "type": "delta",
+      "text": "本地"
+    },
+    {
+      "t": 6.469,
+      "type": "delta",
+      "text": "的"
+    },
+    {
+      "t": 6.478,
+      "type": "delta",
+      "text": "中文"
+    },
+    {
+      "t": 6.488,
+      "type": "delta",
+      "text": "语音"
+    },
+    {
+      "t": 6.497,
+      "type": "delta",
+      "text": "助手"
+    },
+    {
+      "t": 6.507,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 6.517,
+      "type": "delta",
+      "text": "帮你"
+    },
+    {
+      "t": 6.527,
+      "type": "delta",
+      "text": "说话"
+    },
+    {
+      "t": 6.536,
+      "type": "delta",
+      "text": "和"
+    },
+    {
+      "t": 6.545,
+      "type": "delta",
+      "text": "做事"
+    },
+    {
+      "t": 6.554,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 7.414,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 7.414,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 7.414,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 10.886,
+      "type": "tts_end"
+    },
+    {
+      "t": 10.886,
+      "type": "client_playback_done"
+    },
+    {
+      "t": 10.886,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

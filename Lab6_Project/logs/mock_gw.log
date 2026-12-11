@@ -1,0 +1,35 @@
+2026-12-12 06:05:16,697 INFO Lab5 网关启动 ws://0.0.0.0:8765  mode=mock
+2026-12-12 06:05:16,716 INFO server listening on 0.0.0.0:8765
+2026-12-12 06:05:18,302 INFO connection open
+2026-12-12 06:05:18,302 INFO 客户端连接: ('127.0.0.1', 55869)
+2026-12-12 06:05:18,302 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:05:18,403 INFO state idle -> thinking
+2026-12-12 06:05:18,403 INFO ASR[pc-sim]: 你好
+2026-12-12 06:05:18,403 INFO evt=asr dev=pc-sim turn=1 text=你好 asr_ms=0
+2026-12-12 06:05:18,404 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=15
+2026-12-12 06:05:18,406 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=15
+2026-12-12 06:05:18,406 INFO state thinking -> speaking
+2026-12-12 06:05:20,491 INFO LLM 回复: 你好，我是运行在局域网里的本地助手。现在是模拟模式，语音链路已经连通。你可以继续向我提问。
+2026-12-12 06:05:20,492 INFO evt=turn_end dev=pc-sim turn=1 bytes=72000 total_ms=2093
+2026-12-12 06:05:20,493 INFO state speaking -> idle
+2026-12-12 06:05:20,493 INFO playback done: 恢复麦克风
+2026-12-12 06:05:20,494 INFO connection closed
+2026-12-12 06:05:20,494 INFO 客户端断开: ('127.0.0.1', 55869) (pc-sim)
+2026-12-12 06:05:20,769 INFO connection open
+2026-12-12 06:05:20,769 INFO 客户端连接: ('127.0.0.1', 55876)
+2026-12-12 06:05:20,769 INFO 设备接入: pc-sim (protocol=1.1)
+2026-12-12 06:05:21,921 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:05:21,921 INFO state idle -> listening
+2026-12-12 06:05:21,922 INFO state listening -> thinking
+2026-12-12 06:05:21,922 INFO ASR[pc-sim]: 请用一句话介绍一下你自己
+2026-12-12 06:05:21,922 INFO evt=asr dev=pc-sim turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:05:21,923 INFO evt=llm_first dev=pc-sim turn=1 llm_ms=0
+2026-12-12 06:05:21,924 INFO evt=tts_first dev=pc-sim turn=1 first_audio_ms=0
+2026-12-12 06:05:21,924 INFO state thinking -> speaking
+2026-12-12 06:05:22,225 INFO evt=abort dev=pc-sim turn=1
+2026-12-12 06:05:22,225 INFO state speaking -> idle
+2026-12-12 06:05:22,226 INFO evt=turn_end dev=pc-sim turn=1 bytes=12800 total_ms=296
+2026-12-12 06:05:22,830 INFO mic level=6950 noise=120 state=idle manual=False
+2026-12-12 06:05:24,350 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:05:25,443 INFO connection closed
+2026-12-12 06:05:25,444 INFO 客户端断开: ('127.0.0.1', 55876) (pc-sim)

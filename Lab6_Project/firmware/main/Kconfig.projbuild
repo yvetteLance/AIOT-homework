@@ -1,0 +1,19 @@
+menu "Lab5 Voice"
+
+    config LAB5_WIFI_SSID
+        string "WiFi SSID"
+        default "your-ssid"
+
+    config LAB5_WIFI_PASSWORD
+        string "WiFi password"
+        default "your-password"
+
+    config LAB5_WIFI_BSSID
+        string "WiFi BSSID to lock (optional, e.g. 22:4a:41:d8:84:5f; empty = auto)"
+        default ""
+
+    config LAB5_SERVER_URI
+        string "Lab5 gateway WebSocket URI"
+        default "ws://192.168.1.100:8765"
+
+endmenu

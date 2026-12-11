@@ -1,0 +1,150 @@
+{
+  "device_id": "pc-sim",
+  "audio_bytes": 12800,
+  "events": [
+    {
+      "t": 0.028,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "mock",
+      "protocol_version": "1.1",
+      "asr_engine": "mock",
+      "tts_engine": "mock"
+    },
+    {
+      "t": 1.18,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 1.18,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 1.181,
+      "type": "asr",
+      "text": "请用一句话介绍一下你自己",
+      "final": true
+    },
+    {
+      "t": 1.181,
+      "type": "delta",
+      "text": "你"
+    },
+    {
+      "t": 1.181,
+      "type": "delta",
+      "text": "好"
+    },
+    {
+      "t": 1.181,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 1.181,
+      "type": "delta",
+      "text": "我"
+    },
+    {
+      "t": 1.181,
+      "type": "delta",
+      "text": "是"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "运"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "行"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "在"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "局"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "域"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "网"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "里"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "的"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "本"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "地"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "助"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "手"
+    },
+    {
+      "t": 1.182,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 1.183,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 1.183,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 1.183,
+      "type": "audio_first",
+      "bytes": 3200
+    },
+    {
+      "t": 1.482,
+      "type": "client_abort"
+    },
+    {
+      "t": 1.484,
+      "type": "playback_stop"
+    },
+    {
+      "t": 1.485,
+      "type": "state",
+      "state": "idle"
+    }
+  ]
+}

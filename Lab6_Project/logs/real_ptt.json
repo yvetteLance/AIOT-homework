@@ -1,0 +1,118 @@
+{
+  "audio_bytes": 141550,
+  "events": [
+    {
+      "t": 0.025,
+      "type": "ready",
+      "sample_rate": 16000,
+      "mode": "real",
+      "protocol_version": "1.1",
+      "asr_engine": "sherpa",
+      "tts_engine": "piper"
+    },
+    {
+      "t": 0.026,
+      "client": "start"
+    },
+    {
+      "t": 0.034,
+      "client": "end"
+    },
+    {
+      "t": 0.034,
+      "type": "state",
+      "state": "listening"
+    },
+    {
+      "t": 0.162,
+      "type": "state",
+      "state": "thinking"
+    },
+    {
+      "t": 0.163,
+      "type": "asr",
+      "text": "请用一句话介绍一下你",
+      "final": true
+    },
+    {
+      "t": 0.352,
+      "type": "delta",
+      "text": "我"
+    },
+    {
+      "t": 0.36,
+      "type": "delta",
+      "text": "是一个"
+    },
+    {
+      "t": 0.366,
+      "type": "delta",
+      "text": "中文"
+    },
+    {
+      "t": 0.377,
+      "type": "delta",
+      "text": "语音"
+    },
+    {
+      "t": 0.385,
+      "type": "delta",
+      "text": "助手"
+    },
+    {
+      "t": 0.393,
+      "type": "delta",
+      "text": "，"
+    },
+    {
+      "t": 0.401,
+      "type": "delta",
+      "text": "可以帮助"
+    },
+    {
+      "t": 0.408,
+      "type": "delta",
+      "text": "你"
+    },
+    {
+      "t": 0.418,
+      "type": "delta",
+      "text": "说话"
+    },
+    {
+      "t": 0.425,
+      "type": "delta",
+      "text": "和"
+    },
+    {
+      "t": 0.434,
+      "type": "delta",
+      "text": "做"
+    },
+    {
+      "t": 0.442,
+      "type": "delta",
+      "text": "事情"
+    },
+    {
+      "t": 0.451,
+      "type": "delta",
+      "text": "。"
+    },
+    {
+      "t": 1.329,
+      "type": "tts_start",
+      "format": "pcm_s16le",
+      "sample_rate": 16000
+    },
+    {
+      "t": 1.33,
+      "type": "state",
+      "state": "speaking"
+    },
+    {
+      "t": 5.408,
+      "type": "tts_end"
+    }
+  ]
+}

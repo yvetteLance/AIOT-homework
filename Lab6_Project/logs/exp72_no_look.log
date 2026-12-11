@@ -1,0 +1,53 @@
+2026-12-12 06:12:44,613 INFO Lab5 网关启动 ws://0.0.0.0:8766  mode=real
+2026-12-12 06:12:45,265 INFO server listening on 0.0.0.0:8766
+2026-12-12 06:12:45,441 INFO connection open
+2026-12-12 06:12:45,518 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:45,912 INFO sherpa 流式模型已加载: models/sherpa
+2026-12-12 06:12:45,912 INFO 客户端连接: ('127.0.0.1', 56543)
+2026-12-12 06:12:45,912 INFO 设备接入: probe@127.0.0.1 (protocol=1.1)
+2026-12-12 06:12:45,913 INFO connection closed
+2026-12-12 06:12:45,913 INFO 客户端断开: ('127.0.0.1', 56543) (probe@127.0.0.1)
+2026-12-12 06:12:45,915 INFO connection open
+2026-12-12 06:12:45,915 INFO 客户端连接: ('127.0.0.1', 56551)
+2026-12-12 06:12:45,916 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:12:47,532 INFO mic level=857 noise=120 state=idle manual=False
+2026-12-12 06:12:49,070 INFO mic level=436 noise=120 state=idle manual=False
+2026-12-12 06:12:50,603 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:12:51,078 INFO 流式断句: 看看这里有什么东西
+2026-12-12 06:12:51,078 INFO state idle -> listening
+2026-12-12 06:12:51,078 INFO state listening -> thinking
+2026-12-12 06:12:51,078 INFO ASR[sec7-test]: 看看这里有什么东西
+2026-12-12 06:12:51,078 INFO evt=asr dev=sec7-test turn=1 text=看看这里有什么东西 asr_ms=0
+2026-12-12 06:12:51,088 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:12:51,393 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=312
+2026-12-12 06:12:52,854 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1764
+2026-12-12 06:12:52,854 INFO state thinking -> speaking
+2026-12-12 06:12:55,197 INFO LLM 回复: 这里有点东西，你找找看。
+2026-12-12 06:12:55,197 INFO evt=turn_end dev=sec7-test turn=1 bytes=80992 total_ms=4109
+2026-12-12 06:12:55,198 INFO state speaking -> idle
+2026-12-12 06:12:55,198 INFO playback done: 恢复麦克风
+2026-12-12 06:12:55,199 INFO connection closed
+2026-12-12 06:12:55,199 INFO 客户端断开: ('127.0.0.1', 56551) (sec7-test)
+2026-12-12 06:12:55,200 INFO connection open
+2026-12-12 06:12:55,201 INFO 客户端连接: ('127.0.0.1', 56557)
+2026-12-12 06:12:55,201 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:12:56,908 INFO mic level=425 noise=120 state=idle manual=False
+2026-12-12 06:12:58,446 INFO mic level=1204 noise=120 state=idle manual=False
+2026-12-12 06:12:59,981 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:13:01,434 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:13:01,434 INFO state idle -> listening
+2026-12-12 06:13:01,434 INFO state listening -> thinking
+2026-12-12 06:13:01,436 INFO ASR[sec7-test]: 请用一句话介绍一下你自己
+2026-12-12 06:13:01,436 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己 asr_ms=15
+2026-12-12 06:13:01,467 INFO HTTP Request: POST http://127.0.0.1:8081/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:01,498 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:13:01,649 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=219
+2026-12-12 06:13:02,822 INFO mic level=0 noise=120 state=thinking manual=False
+2026-12-12 06:13:02,877 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1452
+2026-12-12 06:13:02,877 INFO state thinking -> speaking
+2026-12-12 06:13:10,102 INFO LLM 回复: 我是一个基于ESP32-S3 Mini的Lab 6实验项目，包含一个蓝色方块和一个红色球体。
+2026-12-12 06:13:10,102 INFO evt=turn_end dev=sec7-test turn=1 bytes=250776 total_ms=8671
+2026-12-12 06:13:10,102 INFO state speaking -> idle
+2026-12-12 06:13:10,102 INFO playback done: 恢复麦克风
+2026-12-12 06:13:10,103 INFO connection closed
+2026-12-12 06:13:10,103 INFO 客户端断开: ('127.0.0.1', 56557) (sec7-test)

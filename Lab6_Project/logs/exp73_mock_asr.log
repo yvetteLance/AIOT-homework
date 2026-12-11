@@ -1,0 +1,31 @@
+2026-12-12 06:13:39,684 INFO Lab5 网关启动 ws://0.0.0.0:8768  mode=real
+2026-12-12 06:13:40,344 INFO server listening on 0.0.0.0:8768
+2026-12-12 06:13:40,429 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:40,494 INFO connection open
+2026-12-12 06:13:40,494 INFO 客户端连接: ('127.0.0.1', 56638)
+2026-12-12 06:13:40,496 INFO 设备接入: probe@127.0.0.1 (protocol=1.1)
+2026-12-12 06:13:40,497 INFO connection closed
+2026-12-12 06:13:40,497 INFO 客户端断开: ('127.0.0.1', 56638) (probe@127.0.0.1)
+2026-12-12 06:13:40,498 INFO connection open
+2026-12-12 06:13:40,498 INFO 客户端连接: ('127.0.0.1', 56644)
+2026-12-12 06:13:40,498 INFO 设备接入: sec7-test (protocol=1.1)
+2026-12-12 06:13:41,928 INFO 流式断句: 请用一句话介绍一下你自己
+2026-12-12 06:13:41,928 INFO state idle -> listening
+2026-12-12 06:13:41,928 INFO state listening -> thinking
+2026-12-12 06:13:41,928 INFO ASR[sec7-test]: 请用一句话介绍一下你自己
+2026-12-12 06:13:41,928 INFO evt=asr dev=sec7-test turn=1 text=请用一句话介绍一下你自己 asr_ms=0
+2026-12-12 06:13:41,935 INFO HTTP Request: POST http://127.0.0.1:8080/v1/chat/completions "HTTP/1.1 200 OK"
+2026-12-12 06:13:41,973 INFO evt=llm_first dev=sec7-test turn=1 llm_ms=46
+2026-12-12 06:13:42,030 INFO mic level=425 noise=120 state=thinking manual=False
+2026-12-12 06:13:43,516 INFO evt=tts_first dev=sec7-test turn=1 first_audio_ms=1594
+2026-12-12 06:13:43,516 INFO state thinking -> speaking
+2026-12-12 06:13:43,543 INFO mic level=1204 noise=120 state=speaking manual=False
+2026-12-12 06:13:45,081 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:13:46,616 INFO mic level=0 noise=120 state=speaking manual=False
+2026-12-12 06:13:46,862 INFO LLM 回复: 我是本地的中文语音助手，帮你解答问题。
+2026-12-12 06:13:46,862 INFO evt=turn_end dev=sec7-test turn=1 bytes=116658 total_ms=4937
+2026-12-12 06:13:46,863 INFO state speaking -> idle
+2026-12-12 06:13:46,863 INFO playback done: 恢复麦克风
+2026-12-12 06:13:48,148 INFO mic level=0 noise=120 state=idle manual=False
+2026-12-12 06:13:48,542 INFO connection closed
+2026-12-12 06:13:48,543 INFO 客户端断开: ('127.0.0.1', 56644) (sec7-test)
