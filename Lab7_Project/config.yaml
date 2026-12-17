@@ -1,0 +1,86 @@
+server:
+  host: 0.0.0.0
+  device_port: 8775          # ESP32 WebSocket 通道（沿用 Lab 6 协议 v1.1）
+  app_port: 8776             # Flutter APP REST + WS /ws/asr 通道
+  mock: false                # true 时不加载真实模型，用于快速跑通链路与自检
+  sample_rate: 16000
+  allowed_devices: []
+  shared_secret: ""
+  protocol_version: "1.1"
+
+app_api:
+  max_body_mb: 32
+  db_path: data/lab6.db
+  reports_dir: reports
+  corpus_dir: corpus
+  lifelog_categories:
+    - 工作
+    - 学习
+    - 健康
+    - 家庭
+    - 财务
+    - 旅行
+    - 其他
+
+asr:
+  engine: sherpa
+  model_dir: ../Lab6_Project/models/sherpa
+  rule1_silence: 2.4
+  rule2_silence: 0.8
+  max_utterance: 15.0
+  num_threads: 2
+  model: small
+  device: cpu
+  compute_type: int8
+  language: zh
+  beam_size: 1
+  download_root: ../Lab6_Project/models/whisper
+  vad: true
+  vad_parameters:
+    threshold: 0.35
+    min_speech_duration_ms: 200
+    min_silence_duration_ms: 250
+    speech_pad_ms: 60
+
+tts:
+  engine: piper
+  voice: ../Lab6_Project/models/piper/zh_CN-huayan-medium.onnx
+  speed: 1.0
+  sample_rate: 16000
+
+llm:
+  base_url: http://127.0.0.1:8080/v1
+  api_key: sk-local
+  model: qwen3-1.7b
+  temperature: 0.4
+  max_tokens: 512
+  system_prompt: >-
+    你是一个运行在本地局域网里的中文语音助手。回答简短、清晰、直接，不要包含多余废话。
+    /no_think
+
+vision:
+  base_url: http://127.0.0.1:8081/v1
+  api_key: sk-local
+  model: qwen3-vl-2b-instruct
+  max_tokens: 256
+  system_prompt: >-
+    你是视觉助手。请用一到两句中文描述图片内容。
+  hints:
+    - 看到
+    - 看见
+    - 看看
+    - 看一下
+    - 画面
+    - 图片
+    - 照片
+
+vad:
+  frame_ms: 20
+  start_threshold: 550
+  speech_start_frames: 3
+  silence_ms: 700
+  min_speech_ms: 300
+  max_utterance_ms: 15000
+
+logging:
+  metrics: true

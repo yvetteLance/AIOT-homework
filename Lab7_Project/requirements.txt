@@ -1,0 +1,12 @@
+aiohttp>=3.10
+websockets>=13.0
+numpy>=1.26
+pyyaml>=6.0
+soundfile>=0.12
+scipy>=1.13
+openai>=1.50
+sherpa-onnx>=1.10
+piper-tts>=1.2
+faster-whisper>=1.0
+pyttsx3>=2.90
+matplotlib>=3.9
